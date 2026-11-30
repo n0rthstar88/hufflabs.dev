@@ -6,11 +6,11 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Projects | James, HuffLabs</title>
-  <meta name="description" content="Monitoring agents, a private game server, Linux desktop apps and open-source contributions by James.">
+  <meta name="description" content="A media server app, monitoring agents, a private game server, Linux desktop apps and open-source contributions by James.">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects | James, HuffLabs">
-  <meta property="og:description" content="Monitoring agents, a private game server, Linux desktop apps and open-source contributions by James.">
+  <meta property="og:description" content="A media server app, monitoring agents, a private game server, Linux desktop apps and open-source contributions by James.">
   <meta property="og:url" content="https://hufflabs.dev/projects/">
   <link rel="canonical" href="https://hufflabs.dev/projects/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -62,7 +62,7 @@
   <main id="main">
     <div class="page-head">
       <h1>Projects</h1>
-      <p class="lede">Monitoring agents, a private game server, Linux desktop apps and open-source work.</p>
+      <p class="lede">A media server app, monitoring agents, a private game server, Linux desktop apps and open-source work.</p>
     </div>
 
     <svg class="wave" viewBox="0 0 1160 28" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#wave"/></svg>
@@ -79,6 +79,21 @@
         </svg>
       </div>
       <div>
+        <article class="item">
+          <h3><a href="https://github.com/n0rthstar88/brigarr">Brigarr</a></h3>
+          <p class="meta">TypeScript · React · Fastify · Docker</p>
+          <p>A self-hosted manager for my home media library, built on top of Sonarr, Radarr, Prowlarr, SABnzbd and Jellyfin. It sorts the library into Movies, Shows, Anime and Kids, checks every new file before it's added, and gives my family one place to browse and see what's ready to watch. Every change is shown first and the apps are backed up before it's made, secrets are encrypted at rest, and over 1,800 tests run before each release.</p>
+          <div class="shots">
+            <figure>
+              <a href="/assets/projects/brigarr-review.webp"><img src="/assets/projects/brigarr-review.webp" width="1100" height="622" loading="lazy" alt="The last step of Brigarr's setup wizard: a list of every folder and library it is about to add in Sonarr, Radarr and Jellyfin, with an Apply 13 changes button."></a>
+              <figcaption>Setup ends with a review of every change before it's made.</figcaption>
+            </figure>
+            <figure>
+              <a href="/assets/projects/brigarr-library.webp"><img src="/assets/projects/brigarr-library.webp" width="1100" height="622" loading="lazy" alt="Brigarr's admin library with sections for Movies, Shows, Anime and Kids in the sidebar, showing the public-domain film Plan 9 from Outer Space."></a>
+              <figcaption>The library, sorted into sections.</figcaption>
+            </figure>
+          </div>
+        </article>
         <article class="item">
           <h3><a href="https://github.com/n0rthstar88/homelab-oncall-agent">Homelab On-Call Agent</a></h3>
           <p class="meta">Python · Checkmk · Proxmox · AI agents</p>
